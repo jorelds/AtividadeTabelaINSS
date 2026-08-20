@@ -1,0 +1,73 @@
+D:\PastaLocal\2DS\DS_Luiz-Quiteria\HelloWorld\bin\Debug\net10.0\HelloWorld.exe
+D:\PastaLocal\2DS\DS_Luiz-Quiteria\HelloWorld\bin\Debug\net10.0\HelloWorld.deps.json
+D:\PastaLocal\2DS\DS_Luiz-Quiteria\HelloWorld\bin\Debug\net10.0\HelloWorld.runtimeconfig.json
+D:\PastaLocal\2DS\DS_Luiz-Quiteria\HelloWorld\bin\Debug\net10.0\HelloWorld.dll
+D:\PastaLocal\2DS\DS_Luiz-Quiteria\HelloWorld\bin\Debug\net10.0\HelloWorld.pdb
+D:\PastaLocal\2DS\DS_Luiz-Quiteria\HelloWorld\obj\Debug\net10.0\HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+D:\PastaLocal\2DS\DS_Luiz-Quiteria\HelloWorld\obj\Debug\net10.0\HelloWorld.AssemblyInfoInputs.cache
+D:\PastaLocal\2DS\DS_Luiz-Quiteria\HelloWorld\obj\Debug\net10.0\HelloWorld.AssemblyInfo.cs
+D:\PastaLocal\2DS\DS_Luiz-Quiteria\HelloWorld\obj\Debug\net10.0\HelloWorld.csproj.CoreCompileInputs.cache
+D:\PastaLocal\2DS\DS_Luiz-Quiteria\HelloWorld\obj\Debug\net10.0\HelloWorld.dll
+D:\PastaLocal\2DS\DS_Luiz-Quiteria\HelloWorld\obj\Debug\net10.0\refint\HelloWorld.dll
+D:\PastaLocal\2DS\DS_Luiz-Quiteria\HelloWorld\obj\Debug\net10.0\HelloWorld.pdb
+D:\PastaLocal\2DS\DS_Luiz-Quiteria\HelloWorld\obj\Debug\net10.0\HelloWorld.genruntimeconfig.cache
+D:\PastaLocal\2DS\DS_Luiz-Quiteria\HelloWorld\obj\Debug\net10.0\ref\HelloWorld.dll
+C:\Users\etechas\Desktop\Aula01\sccp\HelloWorld\bin\Debug\net10.0\HelloWorld.exe
+C:\Users\etechas\Desktop\Aula01\sccp\HelloWorld\bin\Debug\net10.0\HelloWorld.deps.json
+C:\Users\etechas\Desktop\Aula01\sccp\HelloWorld\bin\Debug\net10.0\HelloWorld.runtimeconfig.json
+C:\Users\etechas\Desktop\Aula01\sccp\HelloWorld\bin\Debug\net10.0\HelloWorld.dll
+C:\Users\etechas\Desktop\Aula01\sccp\HelloWorld\bin\Debug\net10.0\HelloWorld.pdb
+C:\Users\etechas\Desktop\Aula01\sccp\HelloWorld\obj\Debug\net10.0\HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\etechas\Desktop\Aula01\sccp\HelloWorld\obj\Debug\net10.0\HelloWorld.AssemblyInfoInputs.cache
+C:\Users\etechas\Desktop\Aula01\sccp\HelloWorld\obj\Debug\net10.0\HelloWorld.AssemblyInfo.cs
+C:\Users\etechas\Desktop\Aula01\sccp\HelloWorld\obj\Debug\net10.0\HelloWorld.csproj.CoreCompileInputs.cache
+C:\Users\etechas\Desktop\Aula01\sccp\HelloWorld\obj\Debug\net10.0\HelloWorld.dll
+C:\Users\etechas\Desktop\Aula01\sccp\HelloWorld\obj\Debug\net10.0\refint\HelloWorld.dll
+C:\Users\etechas\Desktop\Aula01\sccp\HelloWorld\obj\Debug\net10.0\HelloWorld.pdb
+C:\Users\etechas\Desktop\Aula01\sccp\HelloWorld\obj\Debug\net10.0\HelloWorld.genruntimeconfig.cache
+C:\Users\etechas\Desktop\Aula01\sccp\HelloWorld\obj\Debug\net10.0\ref\HelloWorld.dll
+D:\2DS\DS\Aula03\Aula01Variaveis\bin\Debug\net10.0\HelloWorld.exe
+D:\2DS\DS\Aula03\Aula01Variaveis\bin\Debug\net10.0\HelloWorld.deps.json
+D:\2DS\DS\Aula03\Aula01Variaveis\bin\Debug\net10.0\HelloWorld.runtimeconfig.json
+D:\2DS\DS\Aula03\Aula01Variaveis\bin\Debug\net10.0\HelloWorld.dll
+D:\2DS\DS\Aula03\Aula01Variaveis\bin\Debug\net10.0\HelloWorld.pdb
+D:\2DS\DS\Aula03\Aula01Variaveis\obj\Debug\net10.0\HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+D:\2DS\DS\Aula03\Aula01Variaveis\obj\Debug\net10.0\HelloWorld.AssemblyInfoInputs.cache
+D:\2DS\DS\Aula03\Aula01Variaveis\obj\Debug\net10.0\HelloWorld.AssemblyInfo.cs
+D:\2DS\DS\Aula03\Aula01Variaveis\obj\Debug\net10.0\HelloWorld.csproj.CoreCompileInputs.cache
+D:\2DS\DS\Aula03\Aula01Variaveis\obj\Debug\net10.0\HelloWorld.sourcelink.json
+D:\2DS\DS\Aula03\Aula01Variaveis\obj\Debug\net10.0\HelloWorld.dll
+D:\2DS\DS\Aula03\Aula01Variaveis\obj\Debug\net10.0\refint\HelloWorld.dll
+D:\2DS\DS\Aula03\Aula01Variaveis\obj\Debug\net10.0\HelloWorld.pdb
+D:\2DS\DS\Aula03\Aula01Variaveis\obj\Debug\net10.0\HelloWorld.genruntimeconfig.cache
+D:\2DS\DS\Aula03\Aula01Variaveis\obj\Debug\net10.0\ref\HelloWorld.dll
+D:\2DS\ds\Aula01Variaveis\bin\Debug\net10.0\HelloWorld.exe
+D:\2DS\ds\Aula01Variaveis\bin\Debug\net10.0\HelloWorld.deps.json
+D:\2DS\ds\Aula01Variaveis\bin\Debug\net10.0\HelloWorld.runtimeconfig.json
+D:\2DS\ds\Aula01Variaveis\bin\Debug\net10.0\HelloWorld.dll
+D:\2DS\ds\Aula01Variaveis\bin\Debug\net10.0\HelloWorld.pdb
+D:\2DS\ds\Aula01Variaveis\obj\Debug\net10.0\HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+D:\2DS\ds\Aula01Variaveis\obj\Debug\net10.0\HelloWorld.AssemblyInfoInputs.cache
+D:\2DS\ds\Aula01Variaveis\obj\Debug\net10.0\HelloWorld.AssemblyInfo.cs
+D:\2DS\ds\Aula01Variaveis\obj\Debug\net10.0\HelloWorld.csproj.CoreCompileInputs.cache
+D:\2DS\ds\Aula01Variaveis\obj\Debug\net10.0\HelloWorld.sourcelink.json
+D:\2DS\ds\Aula01Variaveis\obj\Debug\net10.0\HelloWorld.dll
+D:\2DS\ds\Aula01Variaveis\obj\Debug\net10.0\refint\HelloWorld.dll
+D:\2DS\ds\Aula01Variaveis\obj\Debug\net10.0\HelloWorld.pdb
+D:\2DS\ds\Aula01Variaveis\obj\Debug\net10.0\HelloWorld.genruntimeconfig.cache
+D:\2DS\ds\Aula01Variaveis\obj\Debug\net10.0\ref\HelloWorld.dll
+C:\ETEC DSII\DSII\Aula01\Aula01\Aula01Variaveis\bin\Debug\net10.0\HelloWorld.exe
+C:\ETEC DSII\DSII\Aula01\Aula01\Aula01Variaveis\bin\Debug\net10.0\HelloWorld.deps.json
+C:\ETEC DSII\DSII\Aula01\Aula01\Aula01Variaveis\bin\Debug\net10.0\HelloWorld.runtimeconfig.json
+C:\ETEC DSII\DSII\Aula01\Aula01\Aula01Variaveis\bin\Debug\net10.0\HelloWorld.dll
+C:\ETEC DSII\DSII\Aula01\Aula01\Aula01Variaveis\bin\Debug\net10.0\HelloWorld.pdb
+C:\ETEC DSII\DSII\Aula01\Aula01\Aula01Variaveis\obj\Debug\net10.0\HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+C:\ETEC DSII\DSII\Aula01\Aula01\Aula01Variaveis\obj\Debug\net10.0\HelloWorld.AssemblyInfoInputs.cache
+C:\ETEC DSII\DSII\Aula01\Aula01\Aula01Variaveis\obj\Debug\net10.0\HelloWorld.AssemblyInfo.cs
+C:\ETEC DSII\DSII\Aula01\Aula01\Aula01Variaveis\obj\Debug\net10.0\HelloWorld.csproj.CoreCompileInputs.cache
+C:\ETEC DSII\DSII\Aula01\Aula01\Aula01Variaveis\obj\Debug\net10.0\HelloWorld.sourcelink.json
+C:\ETEC DSII\DSII\Aula01\Aula01\Aula01Variaveis\obj\Debug\net10.0\HelloWorld.dll
+C:\ETEC DSII\DSII\Aula01\Aula01\Aula01Variaveis\obj\Debug\net10.0\refint\HelloWorld.dll
+C:\ETEC DSII\DSII\Aula01\Aula01\Aula01Variaveis\obj\Debug\net10.0\HelloWorld.pdb
+C:\ETEC DSII\DSII\Aula01\Aula01\Aula01Variaveis\obj\Debug\net10.0\HelloWorld.genruntimeconfig.cache
+C:\ETEC DSII\DSII\Aula01\Aula01\Aula01Variaveis\obj\Debug\net10.0\ref\HelloWorld.dll
